@@ -1,0 +1,4 @@
+ROM Icon Studio integra estos componentes:
+- BinFile.js y vcdiff.js: Rom Patcher JS 3.1.0-b, Marc Robledo y colaboradores, licencia MIT: https://github.com/marcrobledo/RomPatcher.js
+- xdelta-encoder.js: @limrun/xdelta3-wasm 0.2.0, licencia Apache-2.0: https://github.com/limrun-inc/typescript-sdk
+El código xdelta3 incorporado está sujeto a sus licencias correspondientes: https://github.com/jmacd/xdelta
